@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Friends - Aliah Nur Aqilah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-brand">✿ ALIAH NUR AQILAH ✿</div>
+    <ul class="nav-links">
+      <li><a href="INDEX(2.0)(1).html">Home</a></li>
+	  <li><a href="INDEX(2.0).html#biodata">Biodata</a></li>
+	  <li><a href="Games.html">Games</a></li>
+      <a href="INDEX(2.0).html">Assignment</a>
+      <li><a href="friends.html" class="active">Friends</a></li>
+	  <li><a href="Feedback.html">Feedback</a></li>
+	  <li><a href="Contact.html">Contact</a></li>
+    </ul>
+    <div id="live-clock" class="clock-widget">Loading time...</div>
+	<button id="theme-toggle" class="theme-btn" type="button">🌙 Dark</button>
+  </nav>
+
+  <!-- Main Friends Content -->
+  <main class="page-card">
+    <header class="resume-header">
+      <h1>✿ MY FRIENDS ✿</h1>
+      <p class="subtitle">Classmates, teammates, and buddies from Politeknik Metro Kuala Lumpur &amp; beyond</p>
+    </header>
+
+    <hr class="divider">
+
+    <!-- Interactive Category Filter -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterFriends('all', this)">All Friends</button>
+      <button class="filter-btn" onclick="filterFriends('politeknik', this)">Politeknik Squad</button>
+      <button class="filter-btn" onclick="filterFriends('silat', this)">Silat &amp; Co-Curricular</button>
+      <button class="filter-btn" onclick="filterFriends('besties', this)">Close Besties</button>
+    </div>
+
+    <!-- Friends Grid -->
+    <div class="friends-grid">
+      <div class="friend-card" data-group="politeknik">
+        <img src="LILIN.jpg" alt="Friend 1" class="friend-avatar">
+        <h3>Adlin Mukhriz</h3>
+        <span class="friend-role">Politeknik Squad</span>
+        <p>loves to help people for WDT and the leader for PISPA whom helped me handling the students</p>
+      </div>
+	  
+      <div class="friend-card" data-group="politeknik">
+        <img src="SYAHMI.jpg" alt="Friend 2" class="friend-avatar">
+        <h3>Muhammad Syahmi Hakimi</h3>
+        <span class="friend-role">Politeknik Squad</span>
+        <p>The Vice-Class Monitor who often help me with classes handling</p>
+      </div>
+
+      <div class="friend-card" data-group="silat">
+        <img src="KILLA.jpg" alt="Friend 3" class="friend-avatar">
+        <h3>Rabiatul Syakilla</h3>
+        <span class="friend-role">Silat &amp; Co-Curricular</span>
+        <p>Training teammate from Seni Silat who always brings high energy to every practice.</p>
+      </div>
+
+      <div class="friend-card" data-group="besties">
+        <img src="Qaisaraa.jpg" alt="Friend 4" class="friend-avatar">
+        <h3>Nur Ain Qaisara</h3>
+        <span class="friend-role">Close Besties</span>
+        <p>Childhood friend who is always up for weekend food hunting and spending time with.</p>
+      </div>
+
+      <div class="friend-card" data-group="politeknik">
+        <img src="MELLY.jpg" alt="Friend 5" class="friend-avatar">
+        <h3>Nur Mellyza</h3>
+        <span class="friend-role">Politeknik Squad</span>
+        <p>Friend that is stylish and good at fashion. As well friends for JPP and Poli.</p>
+      </div>
+    </div>
+	
+    <div class="btn-group">
+		<a href = "INDEX(2.0)(1).html" class = "secondary-btn">Back To Home</a>
+      <a href="biodata.html" class="primary-btn">View Full Biodata</a>
+	        <a href="FullResume.html" class="secondary-btn">My Full Resume! :3</a>
+    </div>
+  </main>
+
+  <script src="clock.js"></script>
+  <script src="friends.js"></script>
+</body>
+</html>

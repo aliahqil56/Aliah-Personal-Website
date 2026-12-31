@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback - Aliah Nur Aqilah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="brand">✿ ALIAH NUR AQILAH ✿</div>
+    <div class="nav-links">
+      <a href="INDEX(2.0)(1).html">Home</a>
+      <a href="Biodata.html">Biodata</a>
+      <a href="Games.html">Games</a>
+      <a href="INDEX(2.0).html">Assignment</a>
+      <a href="friends.html">Friends</a>
+      <a href="Feedback.html" class="active">Feedback</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-right">
+      <div class="clock-box" id="clock">Loading...</div>
+      <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">Dark</button>
+    </div>
+  </nav>
+
+  <div class="container-narrow">
+    <div class="main-box">
+      <div class="header-text">
+        <h1>✿ WEBSITE FEEDBACK ✿</h1>
+        <p>Leave your thoughts below — your feedback will appear live on this page!</p>
+      </div>
+
+      <!-- FEEDBACK FORM -->
+      <form onsubmit="addFeedback(event)">
+        <div class="form-group">
+          <label for="visitorName">Your Name</label>
+          <input type="text" id="visitorName" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Rate My Website</label>
+          <div class="stars" id="starContainer">
+            <span class="star selected" onclick="setRating(1)">★</span>
+            <span class="star selected" onclick="setRating(2)">★</span>
+            <span class="star selected" onclick="setRating(3)">★</span>
+            <span class="star selected" onclick="setRating(4)">★</span>
+            <span class="star selected" onclick="setRating(5)">★</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="category">Feedback Category</label>
+          <select id="category">
+            <option value="Design & Layout">Design & Layout</option>
+            <option value="Mini Games">Mini Games</option>
+            <option value="Resume & Biodata">Resume & Biodata</option>
+            <option value="General Suggestion">General Suggestion</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Your Message</label>
+          <textarea id="comment" rows="4" placeholder="Write your feedback here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-full">Post Feedback</button>
+      </form>
+
+      <!-- VISITOR FEEDBACK FEED -->
+      <div style="margin-top: 35px; border-top: 2px solid var(--border-color); padding-top: 22px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+          <h3 style="color: var(--accent);">💬 Visitor Feedback Feed (<span id="feedbackCount">0</span>)</h3>
+          <button type="button" onclick="clearFeedback()" style="background: transparent; border: 1px solid var(--border-color); color: var(--text-muted); padding: 4px 10px; border-radius: 5px; cursor: pointer; font-size: 0.8rem;">Clear All</button>
+        </div>
+        <div id="feedbackList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THANK YOU POPUP -->
+  <div class="modal-overlay" id="thankYouModal">
+    <div class="modal-box">
+      <h2>✅ Feedback Posted!</h2>
+      <p id="thankYouText">Thank you! Your comment is now visible in the feed below.</p>
+      <button class="btn" onclick="closeModal()">View Feed</button>
+    </div>
+  </div>
+
+  <script src="feedback.js"></script>
+</body>
+</html>

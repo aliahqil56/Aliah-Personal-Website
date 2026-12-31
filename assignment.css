@@ -1,0 +1,607 @@
+:root {
+  --nav-bg: #1e468c;
+  --page-bg: #cfd6e6;
+  --card-bg: #ffffff;
+  --subcard-bg: #f1f5f9;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --accent: #1e468c;
+  --accent-light: #3b6ec6;
+  --badge-bg: #dbeafe;
+  --border-color: #cbd5e1;
+}
+
+body.dark-mode {
+  --nav-bg: #0f254e;
+  --page-bg: #0f172a;
+  --card-bg: #1e293b;
+  --subcard-bg: #0f172a;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --accent: #3b82f6;
+  --accent-light: #60a5fa;
+  --badge-bg: rgba(59, 130, 246, 0.2);
+  --border-color: #334155;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--page-bg);
+  color: var(--text-main);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Navbar */
+nav {
+  background-color: var(--nav-bg);
+  color: white;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.clock-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.85rem;
+}
+
+.theme-btn {
+  background: #e2e8f0;
+  color: #1e293b;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.82rem;
+  transition: background 0.2s;
+}
+
+.theme-btn:hover {
+  background: #ffffff;
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.main-box {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 35px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: background 0.3s;
+}
+
+.header-text {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.header-text h1 {
+  color: var(--accent);
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.header-text p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Assignment Grid & Cards */
+.assignment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.assignment-badge {
+  display: inline-block;
+  background: var(--badge-bg);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  letter-spacing: 0.4px;
+}
+
+.assignment-card {
+  background: var(--subcard-bg);
+  border-left: 5px solid var(--accent);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+}
+
+.assignment-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(30, 70, 140, 0.18);
+}
+
+.assignment-card h3 {
+  color: var(--accent);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.assignment-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+.card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: var(--accent-light);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  padding: 7px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* Bottom Back Button Container */
+.bottom-nav {
+  text-align: center;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+:root {
+  --bg-ambient: radial-gradient(circle at 12% 18%, #e0e7ff 0%, transparent 45%),
+                radial-gradient(circle at 88% 15%, #dbeafe 0%, transparent 45%),
+                linear-gradient(135deg, #f8fafc 0%, #eef2ff 50%, #f1f5f9 100%);
+  --glass-surface: rgba(255, 255, 255, 0.8);
+  --glass-subcard: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(148, 163, 184, 0.28);
+  --nav-bg: rgba(255, 255, 255, 0.88);
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --accent: #2563eb;
+}
+
+body.dark-mode {
+  --bg-ambient: linear-gradient(135deg, #0b1120 0%, #172554 50%, #0f172a 100%);
+  --glass-surface: rgba(30, 41, 59, 0.72);
+  --glass-subcard: rgba(15, 23, 42, 0.82);
+  --glass-border: rgba(148, 163, 184, 0.22);
+  --nav-bg: rgba(15, 23, 42, 0.9);
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+  --accent: #38bdf8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Outfit', 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--bg-ambient);
+  background-attachment: fixed;
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+nav {
+  background: var(--nav-bg);
+  backdrop-filter: blur(18px);
+  padding: 14px 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px solid var(--glass-border);
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.15rem;
+  background: linear-gradient(90deg, #1e3a8a, #2563eb, #0284c7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 7px 15px;
+  border-radius: 999px;
+  transition: all 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  color: #ffffff;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.clock-box {
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+}
+
+.theme-btn {
+  background: #ffffff;
+  color: #1e3a8a;
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+
+.container {
+  max-width: 920px;
+  margin: 42px auto;
+  padding: 0 22px;
+}
+
+.main-box {
+  background: var(--glass-surface);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(30, 58, 138, 0.08);
+}
+
+.header-text {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header-text h1 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #1e3a8a, #2563eb, #0284c7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 6px;
+}
+
+.header-text p {
+  color: var(--text-muted);
+}
+
+.assignment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.assignment-badge {
+  display: inline-block;
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.assignment-card {
+  background: var(--glass-subcard);
+  border: 1px solid var(--glass-border);
+  border-top: 3px solid var(--accent);
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 22px rgba(30, 58, 138, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.assignment-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(37, 99, 235, 0.15);
+}
+
+.assignment-card h3 {
+  color: var(--accent);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.assignment-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.btn {
+  background: linear-gradient(135deg, #2563eb 0%, #38bdf8 100%);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--accent);
+  border: 1.5px solid var(--accent);
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.bottom-nav {
+  text-align: center;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--glass-border);
+}
+
+/* =========================================
+   THEME VARIABLES (Ambient Light & Dark)
+   ========================================= */
+:root {
+  --bg-gradient: linear-gradient(135deg, #f3f7ff 0%, #e6eefc 50%, #f9f3ff 100%);
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --accent-color: #6366f1;
+  --accent-hover: #4f46e5;
+  
+  /* Glassmorphism Surfaces */
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.8);
+  --glass-shadow: 0 8px 32px rgba(31, 38, 135, 0.08);
+}
+
+[data-theme="dark"], body.dark-mode {
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #090d16 100%);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --accent-color: #818cf8;
+  --accent-hover: #a5b4fc;
+
+  /* Dark Glassmorphism Surfaces */
+  --glass-bg: rgba(30, 41, 59, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================================
+   BASE & AMBIENT BACKGROUND
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+  padding: 2rem 1rem;
+}
+
+/* =========================================
+   ASSIGNMENT GRID & GLASS CARDS
+   ========================================= */
+.assignment-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.assignment-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.assignment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.assignment-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 16px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.assignment-card:hover {
+  transform: translateY(-5px);
+}
+
+.task-badge {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.15);
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+.assignment-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.6rem;
+}
+
+.assignment-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.assignment-link {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.65rem 1.25rem;
+  border-radius: 10px;
+  background: var(--accent-color);
+  color: #ffffff;
+  transition: background 0.2s ease;
+}
+
+.assignment-link:hover {
+  background: var(--accent-hover);
+}
+
+.assignment-card, .project-card, .card {
+  background: rgba(255, 255, 255, 0.35); /* Matches your Games & Home cards */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Dark mode support when Dark button is clicked */
+body.dark-mode .assignment-card,
+body.dark-mode .project-card,
+body.dark-mode .card {
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,281 @@
+:root {
+  --nav-bg: #1e468c;
+  --page-bg: #cfd6e6;
+  --card-bg: #ffffff;
+  --subcard-bg: #f1f5f9;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --accent: #1e468c;
+  --accent-light: #3b6ec6;
+  --border-color: #cbd5e1;
+}
+
+body.dark-mode {
+  --nav-bg: #0f254e;
+  --page-bg: #0f172a;
+  --card-bg: #1e293b;
+  --subcard-bg: #0f172a;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --accent: #3b82f6;
+  --accent-light: #60a5fa;
+  --border-color: #334155;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--page-bg);
+  color: var(--text-main);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Smooth Entrance Animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background-color: var(--nav-bg);
+  color: white;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.nav-brand {
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 5px;
+  display: inline-block;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: rgba(255, 255, 255, 0.22);
+  font-weight: 600;
+}
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+}
+
+.clock-widget {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.theme-btn {
+  background: #e2e8f0;
+  color: #1e293b;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.82rem;
+  transition: background 0.2s;
+}
+
+.theme-btn:hover {
+  background: #ffffff;
+}
+
+/* ================= MAIN RESUME CARD ================= */
+.page-card {
+  max-width: 880px;
+  margin: 38px auto;
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 40px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.1);
+  animation: fadeSlideUp 0.5s ease-out;
+}
+
+/* Resume Header & Photo */
+.resume-header {
+  text-align: center;
+}
+
+.resume-header h1 {
+  color: var(--accent);
+  font-size: 1.9rem;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.photo-box {
+  width: 175px;
+  height: 205px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 4px solid var(--accent);
+  box-shadow: 0 6px 18px rgba(30, 70, 140, 0.22);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-box:hover {
+  transform: scale(1.04);
+  box-shadow: 0 12px 26px rgba(30, 70, 140, 0.35);
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.divider {
+  border: none;
+  border-top: 2px solid var(--border-color);
+  margin: 26px 0;
+}
+
+/* ================= RESUME SECTIONS ================= */
+.resume-section {
+  background: var(--subcard-bg);
+  border-left: 5px solid var(--accent);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.resume-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(30, 70, 140, 0.12);
+}
+
+.resume-section h2 {
+  color: var(--accent);
+  font-size: 1.18rem;
+  margin-bottom: 10px;
+}
+
+.about-text {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+/* Education Info Card */
+.info-card h3 {
+  color: var(--text-main);
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.info-card .meta {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.88rem;
+  margin-bottom: 8px;
+}
+
+.info-card p:last-child {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+/* Lists */
+.clean-list {
+  padding-left: 20px;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+  line-height: 1.8;
+}
+
+.clean-list li::marker {
+  color: var(--accent);
+}
+
+/* ================= BOTTOM BUTTONS ================= */
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.primary-btn {
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.primary-btn:hover {
+  background: var(--accent-light);
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.secondary-btn:hover {
+  background: var(--accent);
+  color: white;
+  transform: translateY(-2px);
+}

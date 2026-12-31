@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aliah's Resume - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-brand">✿ ALIAH NUR AQILAH ✿</div>
+    <ul class="nav-links">
+      <li><a href="INDEX(2.0)(1).html" class="active">Home</a></li>
+	  <li><a href="Biodata.html">Biodata</a></li>
+	  <li><a href="Games.html">Games</a></li>
+      <a href="INDEX(2.0).html">Assignment</a>
+      <li><a href="friends.html">Friends</a></li>
+	  <li><a href="Feedback.html">Feedback</a></li>
+	  <li><a href="Contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-controls">
+      <div id="live-clock" class="clock-widget">Loading time...</div>
+      <button id="theme-toggle" class="theme-btn" type="button">🌙 Dark</button>
+    </div>
+  </nav>
+
+  <!-- Balanced Hero Card -->
+  <main class="page-card hero-card">
+    <h1>✿♣ ALIAH'S RESUME ♣✿</h1>
+    <p class="hero-tagline">
+      Welcome to my personal portfolio! Explore my academic background, technical skills, awards, and co-curricular achievements in Information Technology.
+    </p>
+
+    <div class="btn-group">
+      <button type="button" class="primary-btn" onclick="openWelcomePopup()">Explore Full Resume</button>
+      <a href="biodata.html" class="secondary-btn">View Biodata</a>
+    </div>
+
+    <hr class="divider">
+
+    <!-- Interactive Quick Preview Cards -->
+    <div class="highlights-grid">
+      <div class="highlight-box">
+        <h3>🎓 Education</h3>
+        <p>Diploma in Information Technology at Politeknik Metro Kuala Lumpur.</p>
+      </div>
+      <div class="highlight-box">
+        <h3>💻 Core Skills</h3>
+        <p>HTML &amp; CSS Web Design, IT troubleshooting, and fast team adaptability.</p>
+      </div>
+      <div class="highlight-box">
+        <h3>🏆 Achievements</h3>
+        <p>Academic Excellence Award &amp; 3rd Place City-level Seni Silat Representative.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Popup Modal -->
+  <div id="welcome-popup" class="popup-overlay" onclick="closePopupOutside(event)">
+    <div class="popup-box">
+      <h2>✿ Welcome to My Portfolio! ✿</h2>
+      <p>Thank you for visiting! Ready to view my full resume, education, and awards?</p>
+      <div class="popup-actions">
+        <a href="FullResume.html" class="primary-btn">Yes, Open Resume</a>
+        <button type="button" class="secondary-btn" onclick="closeWelcomePopup()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="clock.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
