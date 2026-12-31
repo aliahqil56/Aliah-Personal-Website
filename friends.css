@@ -1,0 +1,80 @@
+/* Friends Page Filter Buttons */
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  background-color: #e2e8f0;
+  color: #0f172a;
+  border: 1px solid #64748b;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  border-color: #1e3a8a;
+}
+
+/* Friends Cards Grid */
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.friend-card {
+  background-color: #e2e8f0;
+  border: 1px solid #64748b;
+  border-top: 4px solid #1e3a8a;
+  border-radius: 6px;
+  padding: 20px 16px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.friend-card:hover {
+  transform: translateY(-3px);
+}
+
+.friend-avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #1e3a8a;
+  margin-bottom: 10px;
+  background-color: #b0c4de;
+}
+
+.friend-card h3 {
+  font-size: 18px;
+  color: #1e3a8a;
+  margin-bottom: 4px;
+}
+
+.friend-role {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #1e3a8a;
+  padding: 2px 10px;
+  border-radius: 3px;
+  margin-bottom: 10px;
+}
+
+.friend-card p {
+  font-size: 14px;
+  color: #0f172a;
+}

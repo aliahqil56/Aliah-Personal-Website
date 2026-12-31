@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games - Aliah Nur Aqilah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="brand">✿ ALIAH NUR AQILAH ✿</div>
+    <div class="nav-links">
+      <a href="INDEX(2.0)(1).html">Home</a>
+      <a href="Biodata.html">Biodata</a>
+      <a href="games.html" class="active">Games</a>
+      <a href="assignment.html">Assignment</a>
+      <a href="friends.html">Friends</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="clock-box">Thu, 31 Dec 2026</div>
+  </nav>
+
+  <div class="container">
+    <div class="main-box">
+      <div class="header-text">
+        <h1>✿ MINI GAMES ARCADE ✿</h1>
+        <p>Challenge your luck and reflexes in my pure HTML &amp; CSS mini-games!</p>
+      </div>
+
+      <div class="games-grid">
+        <div class="game-card">
+          <div>
+            <h3>💎 Gem Sweeper</h3>
+            <p>Flip the tiles to uncover all 12 hidden gems while avoiding the 4 secret bombs!</p>
+          </div>
+          <a href="#mineModal" class="btn">Play Now</a>
+        </div>
+
+        <div class="game-card">
+          <div>
+            <h3>🎯 Moving Target Sniper</h3>
+            <p>Test your reflex timing! Click the fast-moving target mid-flight to freeze and capture it!</p>
+          </div>
+          <a href="#sniperModal" class="btn">Play Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 1: GEM SWEEPER -->
+  <div class="modal-overlay" id="mineModal">
+    <input type="radio" name="t1" id="t1-light" class="state-input" checked>
+    <input type="radio" name="t1" id="t1-cyber" class="state-input">
+    <input type="radio" name="t1" id="t1-sunset" class="state-input">
+    <input type="radio" name="t1" id="t1-emerald" class="state-input">
+
+    <div class="game-modal">
+      <div class="theme-bar">
+        <span>Theme:</span>
+        <label for="t1-light" class="dot-label" style="background:#ffffff;"></label>
+        <label for="t1-cyber" class="dot-label" style="background:#0f172a;"></label>
+        <label for="t1-sunset" class="dot-label" style="background:#ffe4e6;"></label>
+        <label for="t1-emerald" class="dot-label" style="background:#064e3b;"></label>
+      </div>
+
+      <h2>💎 Gem Sweeper</h2>
+      <p>Click the tiles to find all 12 gems without hitting the 4 bombs!</p>
+
+     <form class="mine-board">
+        <div class="status-banner boom-banner">💥 BOOM! You hit a bomb! Click Play Again to retry.</div>
+        <div class="status-banner win-banner">🏆 YOU WIN! All 12 gems collected!</div>
+
+        <div class="mine-grid">
+          <input type="checkbox" id="g1" class="state-input safe-check"><label for="g1" class="tile"></label>
+          <input type="checkbox" id="g2" class="state-input safe-check"><label for="g2" class="tile"></label>
+          <input type="checkbox" id="b1" class="state-input bomb-check"><label for="b1" class="tile"></label>
+          <input type="checkbox" id="g3" class="state-input safe-check"><label for="g3" class="tile"></label>
+
+          <input type="checkbox" id="g4" class="state-input safe-check"><label for="g4" class="tile"></label>
+          <input type="checkbox" id="b2" class="state-input bomb-check"><label for="b2" class="tile"></label>
+          <input type="checkbox" id="g5" class="state-input safe-check"><label for="g5" class="tile"></label>
+          <input type="checkbox" id="g6" class="state-input safe-check"><label for="g6" class="tile"></label>
+
+          <input type="checkbox" id="g7" class="state-input safe-check"><label for="g7" class="tile"></label>
+          <input type="checkbox" id="g8" class="state-input safe-check"><label for="g8" class="tile"></label>
+          <input type="checkbox" id="b3" class="state-input bomb-check"><label for="b3" class="tile"></label>
+          <input type="checkbox" id="g9" class="state-input safe-check"><label for="g9" class="tile"></label>
+
+          <input type="checkbox" id="b4" class="state-input bomb-check"><label for="b4" class="tile"></label>
+          <input type="checkbox" id="g10" class="state-input safe-check"><label for="g10" class="tile"></label>
+          <input type="checkbox" id="g11" class="state-input safe-check"><label for="g11" class="tile"></label>
+          <input type="checkbox" id="g12" class="state-input safe-check"><label for="g12" class="tile"></label>
+        </div>
+
+        <div class="gem-counter"></div>
+
+        <button type="reset" class="btn">Play Again</button>
+        <a href="#" class="btn close-btn">Close</a>
+      </form>
+    </div>
+  </div>
+
+  <!-- POPUP 2: MOVING TARGET SNIPER -->
+  <div class="modal-overlay" id="sniperModal">
+    <input type="radio" name="t2" id="t2-light" class="state-input" checked>
+    <input type="radio" name="t2" id="t2-cyber" class="state-input">
+    <input type="radio" name="t2" id="t2-sunset" class="state-input">
+    <input type="radio" name="t2" id="t2-emerald" class="state-input">
+
+    <div class="game-modal">
+      <div class="theme-bar">
+        <span>Theme:</span>
+        <label for="t2-light" class="dot-label" style="background:#ffffff;"></label>
+        <label for="t2-cyber" class="dot-label" style="background:#0f172a;"></label>
+        <label for="t2-sunset" class="dot-label" style="background:#ffe4e6;"></label>
+        <label for="t2-emerald" class="dot-label" style="background:#064e3b;"></label>
+      </div>
+
+      <h2>🎯 Moving Target Sniper</h2>
+      <p>Catch the moving target! Click it to freeze it in place.</p>
+
+      <form>
+        <input type="checkbox" id="sniper-hit" class="state-input">
+        <div class="sniper-win">🎉 DIRECT HIT! Awesome reflexes!</div>
+
+        <div class="sniper-arena">
+          <label for="sniper-hit" class="moving-target">🎯</label>
+        </div>
+
+        <button type="reset" class="btn">Reset Target</button>
+        <a href="#" class="btn close-btn">Close</a>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
