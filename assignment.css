@@ -605,3 +605,224 @@ body.dark-mode .card {
   background: rgba(30, 41, 59, 0.5);
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
+
+/* Main Page Background & Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0e8f5 0%, #c8d6eb 100%);
+  color: #334155;
+  min-height: 100vh;
+}
+
+/* Glassmorphism Main Container */
+.container, .assignment-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 30px rgba(31, 38, 135, 0.08);
+  text-align: center;
+}
+
+/* Headings */
+h1, .page-title {
+  color: #2563eb;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+}
+
+/* Two-Column Card Grid */
+.cards-grid, .project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+/* Individual Project Cards (Matches Games Cards) */
+.card, .project-card {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 14px;
+  padding: 25px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover, .project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.12);
+}
+
+.card h3, .project-card h3 {
+  color: #2563eb;
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.card p, .project-card p {
+  color: #475569;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Full-Width Blue Action Buttons (Matches "Play Now" Buttons) */
+.btn, .card button, .card a {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #3b82f6;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover, .card button:hover, .card a:hover {
+  background-color: #2563eb;
+}
+
+/* 1. Page Background (Matches all other pages) */
+body {
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+  color: #1e293b;
+}
+
+/* 2. Main Glass Card Container */
+.container, .assignment-container {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+/* 3. Main Heading & Subtitle */
+h1, .page-title {
+  color: #2563eb; /* Royal Blue instead of Cyan */
+}
+
+/* 4. Small Top Tag ("PROJECT 01 - HTML & CSS") */
+.tag, .badge, .project-tag {
+  background-color: rgba(59, 130, 246, 0.12);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.25);
+}
+
+/* 5. Card Borders & Titles */
+.card, .project-card {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid #94a3b8; /* Subtle slate border like your Biodata/Friends cards */
+}
+
+.card h3, .project-card h3 {
+  color: #1d4ed8;
+}
+
+/* 6. Action Buttons ("Open Portfolio" & "Open Full Resume") */
+.btn, .card button, .card a {
+  background-color: #3b82f6; /* Matches "Play Now" & "Explore Full Resume" */
+  color: #ffffff;
+}
+
+.btn:hover, .card button:hover, .card a:hover {
+  background-color: #2563eb;
+}
+
+body {
+  /* Soft lavender-purple to blue gradient matching Home */
+  background: linear-gradient(135deg, #e2d9f3 0%, #d4dff7 50%, #c5d8f8 100%);
+  background-attachment: fixed;
+  color: #334155;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Navbar Container */
+header, nav, .navbar {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+/* Brand Logo ("ALIAH NUR AQILAH") */
+.logo, .brand, nav a:first-child {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #4f7df3;
+}
+
+/* Navbar Links */
+nav ul li a, .nav-links a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+/* Active Pill ("Assignment" button) */
+nav ul li a.active, .nav-links a.active {
+  background-color: #5b8def; /* Soft periwinkle-blue matching "Home" pill */
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* "WEB DESIGN ASSIGNMENTS" Title */
+h1, .page-title {
+  color: #3b6ef6;
+  font-weight: 700;
+}
+
+/* "Open Portfolio" & "Open Full Resume" Buttons */
+.btn, .card button, .card a {
+  background-color: #5b8def;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.btn:hover, .card button:hover, .card a:hover {
+  background-color: #4376e6;
+}
+
+/* Match the card border and alignment from index.html */
+.assignment-card, .project-card, .card {
+  border: 1.5px solid #475569; /* Matches the crisp dark border on your Home cards */
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Aligns both blue buttons at the bottom */
+}
+
+/* Dark mode border support */
+body.dark-mode .assignment-card,
+body.dark-mode .project-card,
+body.dark-mode .card {
+  border-color: rgba(255, 255, 255, 0.25);
